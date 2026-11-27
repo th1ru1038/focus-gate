@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Focus Gate</title>
+<style>body{font:14px system-ui;width:300px;padding:16px;line-height:1.4}label{display:block;margin:12px 0}input{width:100%;box-sizing:border-box;padding:8px}button{padding:8px 12px}#status{margin:12px 0;color:#333}</style>
+</head><body><h2>Focus Gate</h2><div id="status"></div>
+<form id="form"><label>What observable output will exist at the end?<input id="outcome" required minlength="10" placeholder="Solve 5 indexing problems without notes"></label>
+<label>What is the next producing action?<input id="nextAction" required minlength="5" placeholder="Attempt problem 1"></label>
+<label>Minutes<input id="minutes" type="number" min="1" max="240" value="25" required></label>
+<button type="submit">Start on this tab</button></form><button id="stop" hidden>End session</button>
+<script src="popup.js"></script></body></html>

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Gate",
+  "version": "0.1.0",
+  "description": "Keep browser detours tied to a concrete work outcome.",
+  "permissions": ["tabs", "storage", "alarms"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" }
+}
